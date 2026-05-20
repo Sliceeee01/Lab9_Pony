@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Pony_Wiki</string>
+
+    <string name="pony1">Twilight Sparkle</string>
+    <string name="pony2">Applejack</string>
+    <string name="pony3">Rainbow Dash</string>
+    <string name="pony4">Rarity</string>
+    <string name="pony5">Fluttershy</string>
+    <string name="pony6">Pinkie Pie</string>
+
+    <string name="pony1_description">Сумеречная Искорка — принцесса дружбы, главная героиня. Обожает книги и магию. Её символ — шестиконечная звезда.</string>
+    <string name="pony2_description">Эпплджек — честная и трудолюбивая пони с яблочной фермы. Её символ — три красных яблока.</string>
+    <string name="pony3_description">Радуга Дэш — самая быстрая пони в Эквестрии. Обожает скорость и соревнования. Её символ — молния с радугой.</string>
+    <string name="pony4_description">Рарити — талантливый дизайнер и модельер. Обожает моду и драгоценные камни. Её символ — три алмаза.</string>
+    <string name="pony5_description">Флаттершай — добрая и заботливая пони, которая любит животных. Её символ — три розовых бабочки.</string>
+    <string name="pony6_description">Пинки Пай — королева вечеринок. Весёлая, энергичная и непредсказуемая. Её символ — три воздушных шара.</string>
+
+
+    <string name="previous">← Назад</string>
+    <string name="next">Вперёд →</string>
+</resources>
